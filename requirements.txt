@@ -1,0 +1,5 @@
+# Core pipeline uses only the Python standard library.
+# Optional: only needed for `--llm`.
+anthropic>=0.40
+# Optional: only needed to read data/excel_items.xlsx.
+openpyxl>=3.1

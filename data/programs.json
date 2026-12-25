@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-15",
+  "programs": [
+    {
+      "id": "BIL",
+      "name": "Billing Modernization",
+      "sponsor": "Maria Lopez (CFO)",
+      "start": "2026-06-01",
+      "end": "2027-03-31",
+      "budget": 2400000,
+      "spent": 1450000,
+      "sources": [
+        "jira"
+      ]
+    },
+    {
+      "id": "NET",
+      "name": "Network Provisioning Automation",
+      "sponsor": "James Okafor (COO)",
+      "start": "2026-07-01",
+      "end": "2027-02-28",
+      "budget": 1800000,
+      "spent": 1090000,
+      "sources": [
+        "ado"
+      ]
+    },
+    {
+      "id": "POR",
+      "name": "Customer Portal Revamp",
+      "sponsor": "Elena Petrova (CMO)",
+      "start": "2026-08-01",
+      "end": "2027-02-15",
+      "budget": 1200000,
+      "spent": 880000,
+      "sources": [
+        "jira",
+        "servicenow"
+      ]
+    },
+    {
+      "id": "CLD",
+      "name": "Cloud Migration Wave 2",
+      "sponsor": "Tom Becker (CIO)",
+      "start": "2026-09-01",
+      "end": "2027-04-30",
+      "budget": 2000000,
+      "spent": 1450000,
+      "sources": [
+        "ado",
+        "servicenow"
+      ]
+    }
+  ]
+}

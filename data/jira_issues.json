@@ -1,0 +1,981 @@
+{
+  "issues": [
+    {
+      "key": "BIL-125",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Billing audit log hardening",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 5,
+        "duedate": "2026-07-17",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-104",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Billing audit log phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Asha Rao"
+        },
+        "story_points": 1,
+        "duedate": "2026-11-30",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-148",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Invoice service phase 2",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Ben Ortiz"
+        },
+        "story_points": 8,
+        "duedate": "2026-10-14",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-131",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Invoice service rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Ben Ortiz"
+        },
+        "story_points": 5,
+        "duedate": "2026-11-02",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-157",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Usage mediation testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Chen Li"
+        },
+        "story_points": 1,
+        "duedate": "2026-07-27",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-118",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Usage mediation phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 5,
+        "duedate": "2026-08-21",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-133",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation integration",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 3,
+        "duedate": "2026-10-28",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-160",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Billing audit log phase 2",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 1,
+        "duedate": "2026-11-17",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-128",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation hardening",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Chen Li"
+        },
+        "story_points": 2,
+        "duedate": "2026-10-01",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-106",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Dunning workflow rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Priya Nair"
+        },
+        "story_points": 1,
+        "duedate": "2026-08-08",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-147",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 1,
+        "duedate": "2026-10-31",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-152",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Invoice service integration",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 5,
+        "duedate": "2026-12-08",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-103",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Asha Rao"
+        },
+        "story_points": 5,
+        "duedate": "2026-08-05",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-138",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Payment gateway adapter phase 2",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 3,
+        "duedate": "2026-09-02",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-115",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Billing audit log phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Chen Li"
+        },
+        "story_points": 8,
+        "duedate": "2026-09-25",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-122",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Dunning workflow testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Asha Rao"
+        },
+        "story_points": 1,
+        "duedate": "2026-12-03",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-101",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Rating engine testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Chen Li"
+        },
+        "story_points": 2,
+        "duedate": "2026-11-28",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-156",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Usage mediation rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Asha Rao"
+        },
+        "story_points": 5,
+        "duedate": "2026-09-18",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-136",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Payment gateway adapter integration",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Chen Li"
+        },
+        "story_points": 1,
+        "duedate": "2026-10-05",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-111",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Rating engine phase 2",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 3,
+        "duedate": "2026-10-25",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-124",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Usage mediation phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Ben Ortiz"
+        },
+        "story_points": 8,
+        "duedate": "2026-10-08",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-108",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Invoice service data export",
+        "status": {
+          "name": "Blocked"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 5,
+        "duedate": "2026-12-21",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-114",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation phase 2",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Chen Li"
+        },
+        "story_points": 1,
+        "duedate": "2027-03-05",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-142",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation hardening",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Ben Ortiz"
+        },
+        "story_points": 2,
+        "duedate": "2026-12-27",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-135",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Payment gateway adapter phase 1",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Ben Ortiz"
+        },
+        "story_points": 8,
+        "duedate": "2026-12-29",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-163",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Tax calculation rollout",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Asha Rao"
+        },
+        "story_points": 8,
+        "duedate": "2027-01-16",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-119",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Billing audit log phase 1",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Priya Nair"
+        },
+        "story_points": 3,
+        "duedate": "2027-03-03",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "BIL-145",
+      "fields": {
+        "project": {
+          "key": "BIL"
+        },
+        "summary": "Billing audit log rollout",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Dana Webb"
+        },
+        "story_points": 3,
+        "duedate": "2027-02-10",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-347",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Analytics events rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Nina Costa"
+        },
+        "story_points": 3,
+        "duedate": "2026-10-06",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-330",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Self-service upgrade rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Nina Costa"
+        },
+        "story_points": 3,
+        "duedate": "2026-09-26",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-301",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Accessibility fixes rollout",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Kai Nakamura"
+        },
+        "story_points": 3,
+        "duedate": "2026-10-23",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-333",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Bill view phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Priya Nair"
+        },
+        "story_points": 2,
+        "duedate": "2026-10-13",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-318",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Accessibility fixes testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Kai Nakamura"
+        },
+        "story_points": 5,
+        "duedate": "2026-10-07",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-343",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Analytics events phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Nina Costa"
+        },
+        "story_points": 2,
+        "duedate": "2026-08-22",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-351",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Bill view testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 3,
+        "duedate": "2026-09-10",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-329",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Analytics events testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Kai Nakamura"
+        },
+        "story_points": 5,
+        "duedate": "2026-11-29",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-354",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Order tracking testing",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Zoe Adams"
+        },
+        "story_points": 8,
+        "duedate": "2026-10-07",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-302",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Accessibility fixes phase 1",
+        "status": {
+          "name": "Done"
+        },
+        "assignee": {
+          "displayName": "Nina Costa"
+        },
+        "story_points": 8,
+        "duedate": "2026-10-03",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-344",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Analytics events phase 2",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 5,
+        "duedate": "2026-12-21",
+        "labels": [],
+        "issuelinks": [
+          {
+            "type": {
+              "name": "Depends"
+            },
+            "inwardIssue": {
+              "key": "2161"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "POR-331",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Order tracking testing",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Zoe Adams"
+        },
+        "story_points": 2,
+        "duedate": "2026-12-20",
+        "labels": [],
+        "issuelinks": [
+          {
+            "type": {
+              "name": "Depends"
+            },
+            "inwardIssue": {
+              "key": "BIL-108"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "POR-314",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Self-service upgrade rollout",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Kai Nakamura"
+        },
+        "story_points": 2,
+        "duedate": "2027-01-15",
+        "labels": [],
+        "issuelinks": [
+          {
+            "type": {
+              "name": "Depends"
+            },
+            "inwardIssue": {
+              "key": "2161"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "POR-310",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Self-service upgrade testing",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 3,
+        "duedate": "2027-01-27",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-307",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Notification centre testing",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Priya Nair"
+        },
+        "story_points": 5,
+        "duedate": "2026-12-07",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-327",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Analytics events integration",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 5,
+        "duedate": "2027-02-01",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-304",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Notification centre integration",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Priya Nair"
+        },
+        "story_points": 5,
+        "duedate": "2026-12-06",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-337",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Account dashboard integration",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 5,
+        "duedate": "2027-01-14",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-324",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Order tracking integration",
+        "status": {
+          "name": "To Do"
+        },
+        "assignee": {
+          "displayName": "Nina Costa"
+        },
+        "story_points": 5,
+        "duedate": "2026-12-03",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-321",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Accessibility fixes rollout",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Priya Nair"
+        },
+        "story_points": 3,
+        "duedate": "2026-12-09",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-339",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Accessibility fixes integration",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 2,
+        "duedate": "2027-01-10",
+        "labels": [],
+        "issuelinks": []
+      }
+    },
+    {
+      "key": "POR-341",
+      "fields": {
+        "project": {
+          "key": "POR"
+        },
+        "summary": "Login and SSO phase 1",
+        "status": {
+          "name": "In Progress"
+        },
+        "assignee": {
+          "displayName": "Ivan Petrov"
+        },
+        "story_points": 2,
+        "duedate": "2026-11-30",
+        "labels": [],
+        "issuelinks": []
+      }
+    }
+  ]
+}

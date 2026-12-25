@@ -1,0 +1,5 @@
+as_of,program_id,program,sponsor,rag,risk_score,percent_complete,percent_time_elapsed,spi,cpi,forecast_finish,slip_days,budget,spent,forecast_cost,open_items,blocked_items,overdue_items,dependencies_exposed,dependencies_causing
+2026-12-15,POR,Customer Portal Revamp,Elena Petrova (CMO),Red,80,0.457,0.687,0.665,0.623,2027-05-26,100,1200000.0,880000.0,1926897.0,17,0,6,3,0
+2026-12-15,NET,Network Provisioning Automation,James Okafor (COO),Red,63,0.531,0.69,0.77,0.877,2027-05-11,72,1800000.0,1090000.0,2051765.0,13,4,4,0,2
+2026-12-15,CLD,Cloud Migration Wave 2,Tom Becker (CIO),Green,32,0.464,0.436,1.066,0.64,2027-04-15,0,2000000.0,1450000.0,3123077.0,18,3,2,0,0
+2026-12-15,BIL,Billing Modernization,Maria Lopez (CFO),Green,10,0.712,0.65,1.094,1.178,2027-03-05,0,2400000.0,1450000.0,2037838.0,7,1,0,0,1
